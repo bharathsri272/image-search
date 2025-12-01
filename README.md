@@ -1,12 +1,13 @@
-# 🔍 Image Search App  
-A clean and fast React image search tool that uses the **Pixabay API** to fetch high-quality photos.  
-Built with **React + Vite**, featuring infinite scroll, smooth loading, and a modern UI.
-
----
+# 🔍 Image Search App
 
 ## 🚀 Live Demo  
-_Deployed link goes here_  
-(After deployment, update this section.)
+Try the deployed app here:
+
+👉 **https://image-search-dun-eight.vercel.app/**
+
+[![Vercel Deployment](https://img.shields.io/badge/Deploy-Vercel-black?logo=vercel)](https://image-search-dun-eight.vercel.app/)
+
+A fast and minimal React-based image search app powered by the Pixabay API, featuring infinite scroll, responsive grid layout, and smooth loading animations.
 
 ---
 
